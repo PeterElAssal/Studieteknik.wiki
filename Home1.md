@@ -13,9 +13,20 @@
 [My Board](https://github.com/users/PeterElAssal/projects/2)   
 
 Softwareudviklingsmodel
+
+* vandfaldsmodellen
 * Agile
 * Agile
-* Agile
+
+user story
+
+* App Startes
+* Bruger vælger 1, 2, eller 3
+* ny skærmbillede dukker op hvor
+bruger skal vælge en specifikt fag, lærer, eller elev (afhænger af hvilket nummer du har valgt)
+* brugeren vælger mellem forskellige fag, hvis du valgte nummer 1, 
+forskellige lærere, hvis du valgte nummer 2, og forskellige elever, hvis du valgte 3
+* Søgresultat udskrives.
 
 
 
