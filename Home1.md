@@ -13,6 +13,9 @@
 [My Board](https://github.com/users/PeterElAssal/projects/2)   
 
 Softwareudviklingsmodel
+* Agile
+* Agile
+* Agile
 
 
 
