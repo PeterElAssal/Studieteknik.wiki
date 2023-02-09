@@ -16,7 +16,7 @@ Softwareudviklingsmodel
 
 * vandfaldsmodellen
 * Agile
-* Agile
+* vandfaldsmodellen
 
 User story
 
