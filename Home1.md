@@ -1,5 +1,5 @@
 # Studieteknik
-[Se målpind](https://github.com/PeterElAssal/Studieteknik/wiki/_new)
+[Se målpind](https://github.com/PeterElAssal/Studieteknik/wiki/m%C3%A5lpind)
 ### Markdown [Tutorial](https://www.markdowntutorial.com/)
 * [Italics and Bold](https://user-images.githubusercontent.com/94748468/216936135-4b8c9d70-7603-4686-9a93-0ae8d44d3efb.png)  
 * [Headers](https://user-images.githubusercontent.com/94748468/216936138-2a833f87-7830-4ae8-b21a-e0f8ae9a2ae8.png)  
