@@ -18,7 +18,7 @@ Softwareudviklingsmodel
 * Agile
 * Agile
 
-user story
+User story
 
 * App Startes
 * Bruger vælger 1, 2, eller 3
