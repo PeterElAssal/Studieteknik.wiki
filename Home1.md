@@ -1,6 +1,6 @@
 # Studieteknik
 [målpind](https://github.com/PeterElAssal/Studieteknik/wiki/_new)
-### Markdown [Tutorial](https://github.com/PeterElAssal/Studieteknik/wiki/_new)
+### Markdown [Tutorial](https://www.figma.com/file/EGvf7fqmCiQK2as2bE0jjD/Wireframe?node-id=0%3A1&t=PX0MQqA60irhwNna-1)
 * [Italics and Bold](https://user-images.githubusercontent.com/94748468/216936135-4b8c9d70-7603-4686-9a93-0ae8d44d3efb.png)  
 * [Headers](https://user-images.githubusercontent.com/94748468/216936138-2a833f87-7830-4ae8-b21a-e0f8ae9a2ae8.png)  
 * [Links](https://user-images.githubusercontent.com/94748468/216936141-a645e75d-d794-4cf8-9ad9-a825e816cb1a.png)  
