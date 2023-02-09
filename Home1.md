@@ -28,5 +28,9 @@ bruger skal vælge en specifikt fag, lærer, eller elev (afhænger af hvilket nu
 forskellige lærere, hvis du valgte nummer 2, og forskellige elever, hvis du valgte 3
 * Søgresultat udskrives.
 
+Semi Prototype
+
+https://www.figma.com/file/EGvf7fqmCiQK2as2bE0jjD/Wireframe?node-id=0%3A1&t=PX0MQqA60irhwNna-1
+
 
 
