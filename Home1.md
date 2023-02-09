@@ -32,5 +32,8 @@ Semi Prototype
 
 https://www.figma.com/file/EGvf7fqmCiQK2as2bE0jjD/Wireframe?node-id=0%3A1&t=PX0MQqA60irhwNna-1
 
+[Use Case](https://user-images.githubusercontent.com/94748468/217770768-69082a40-29cb-406f-9a49-ac1dbadf1947.png)
+
+
 
 
